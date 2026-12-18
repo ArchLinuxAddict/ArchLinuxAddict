@@ -20,7 +20,7 @@ Reverse engineer and malware analyst at FG_Teams. I work mostly on Android and n
 | [sckit-vmp-research](https://github.com/ArchLinuxAddict/sckit-vmp-research) | Static reconstruction of an Android VM protector: string encoding, method records, native dispatch, 159 mapped opcodes. |
 | [android-shazhudao-rat](https://github.com/ArchLinuxAddict/android-shazhudao-rat) | Commercial Android RAT distributed as a fake "TikTok Pro" via Instagram ads. Payload decryptor, C2, IOCs, YARA, removal steps. |
 | [windows-webview2-clipboard-hijacker](https://github.com/ArchLinuxAddict/windows-webview2-clipboard-hijacker) | Crypto clipboard hijacker persisting via a COM hijack. All 43 API hashes resolved, full address pool recovered, detection and removal scripts. |
-| [oppo-a79-rbx-adware-teardown](https://github.com/ArchLinuxAddict/oppo-a79-rbx-adware-teardown) | HOME-role hijacking adware launcher found preinstalled-style on an OPPO A79 5G. |
+| [oppo-a79-rbx-adware-teardown](https://github.com/ArchLinuxAddict/oppo-a79-rbx-adware-teardown) | HOME-role hijacking adware launcher and fake cleaner app found on an OPPO A79 5G. |
 | [dex2c-recovery-lab](https://github.com/ArchLinuxAddict/dex2c-recovery-lab) | Methodology and reproducible examples behind the Dex2C toolkit, including where it fails. |
 
 ## Tools I use
