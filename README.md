@@ -147,9 +147,9 @@ Field report and detection toolkit for a Windows crypto clipper masquerading as 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/output/github-contribution-grid-snake.svg" />
-  <img width="100%" alt="Animated GitHub contribution graph for ArchLinuxAddict" src="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/github-contribution-grid-snake.svg" />
+  <img width="100%" alt="Animated GitHub contribution graph for ArchLinuxAddict" src="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/github-contribution-grid-snake-dark.svg" />
 </picture>
 
 <br/>
