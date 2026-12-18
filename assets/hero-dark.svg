@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Eliza Pears — Reverse Engineering, Malware Analysis, Detection Engineering</title>
+  <desc id="hero-desc">Profile header banner for Eliza Pears (ArchLinuxAddict), security researcher at FG_Teams focusing on Android and native reverse engineering, application protectors, malware analysis, and detection engineering.</desc>
+  <defs>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b111b"/>
+      <stop offset="55%" stop-color="#0d1524"/>
+      <stop offset="100%" stop-color="#111d33"/>
+    </linearGradient>
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1f6feb" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#58a6ff" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#a371f7" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#1f6feb" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow-blue" cx="18%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#1f6feb" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#1f6feb" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-purple" cx="85%" cy="80%" r="48%">
+      <stop offset="0%" stop-color="#8957e5" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#8957e5" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-dark" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#30363d" stroke-width="0.6" stroke-opacity="0.35"/>
+    </pattern>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="1198" height="218" rx="14" ry="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .fade-1 { animation: fadeUp 0.7s ease-out both; }
+    .fade-2 { animation: fadeUp 0.85s ease-out 0.12s both; }
+    .fade-3 { animation: fadeUp 1.0s ease-out 0.24s both; }
+    .pulse-dot { animation: dotPulse 2.6s ease-in-out infinite; transform-origin: 72px 54px; }
+    .scan-beam { animation: beamSweep 7s ease-in-out infinite; }
+    .trace-1 { animation: tracePulse 4.5s ease-in-out infinite; }
+    .trace-2 { animation: tracePulse 4.5s ease-in-out 1.5s infinite; }
+    .trace-3 { animation: tracePulse 4.5s ease-in-out 3.0s infinite; }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes dotPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes beamSweep {
+      0% { transform: translateX(-420px); }
+      50% { transform: translateX(420px); }
+      100% { transform: translateX(-420px); }
+    }
+    @keyframes tracePulse {
+      0%, 100% { opacity: 0.32; }
+      50% { opacity: 0.72; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .fade-1, .fade-2, .fade-3, .pulse-dot, .scan-beam, .trace-1, .trace-2, .trace-3 { animation: none !important; opacity: 1; }
+      .trace-1, .trace-2, .trace-3 { opacity: 0.45; }
+    }
+  </style>
+
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="1200" height="220" fill="url(#bg-dark)"/>
+    <rect x="0" y="0" width="1200" height="220" fill="url(#grid-dark)"/>
+    <rect x="0" y="0" width="1200" height="220" fill="url(#glow-blue)"/>
+    <rect x="0" y="0" width="1200" height="220" fill="url(#glow-purple)"/>
+
+    <!-- Animated top accent sweep -->
+    <rect class="scan-beam" x="150" y="0" width="900" height="3" fill="url(#accent-line)"/>
+
+    <!-- Subtle reverse-engineering trace panel on the right -->
+    <g class="mono" font-size="12" fill="#8b949e">
+      <rect x="855" y="34" width="295" height="152" rx="10" fill="#0d1117" fill-opacity="0.72" stroke="#30363d" stroke-width="1"/>
+      <circle cx="875" cy="52" r="4" fill="#30363d"/>
+      <circle cx="890" cy="52" r="4" fill="#30363d"/>
+      <circle cx="905" cy="52" r="4" fill="#30363d"/>
+      <text x="922" y="56" font-size="11" fill="#6e7681">analysis.profile</text>
+      <line x1="855" y1="68" x2="1150" y2="68" stroke="#21262d" stroke-width="1"/>
+
+      <text x="874" y="92" class="trace-1"><tspan fill="#58a6ff">0x0010</tspan>  DEX -&gt; JNI -&gt; ELF</text>
+      <text x="874" y="116" class="trace-2"><tspan fill="#a371f7">0x0024</tspan>  VMP · Packer · Dex2C</text>
+      <text x="874" y="140" class="trace-3"><tspan fill="#3fb950">0x0038</tspan>  IOCs · YARA · Runbooks</text>
+      <text x="874" y="166" fill="#6e7681">mode: evidence-first · sanitized</text>
+    </g>
+
+    <!-- Status pill -->
+    <g class="fade-1">
+      <rect x="56" y="40" width="232" height="28" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <circle class="pulse-dot" cx="72" cy="54" r="4.5" fill="#3fb950"/>
+      <text x="86" y="58" class="mono" font-size="11.5" fill="#c9d1d9" letter-spacing="0.6">FG_TEAMS · SECURITY RESEARCH</text>
+    </g>
+
+    <!-- Main title & subtitle -->
+    <g class="fade-2">
+      <text x="56" y="122" class="sans" font-size="46" font-weight="700" fill="#f0f6fc" letter-spacing="-0.8">Eliza Pears</text>
+      <text x="312" y="120" class="mono" font-size="16" fill="#58a6ff">@ArchLinuxAddict</text>
+    </g>
+
+    <g class="fade-3">
+      <text x="56" y="156" class="sans" font-size="18" font-weight="500" fill="#c9d1d9">Reverse Engineer &amp; Malware Analyst</text>
+      <text x="56" y="184" class="mono" font-size="13" fill="#8b949e">Android / Native Internals  ·  Packers &amp; VMPs  ·  Detection Engineering  ·  Arch Linux</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="218" rx="14" ry="14" fill="none" stroke="#30363d" stroke-width="1.2"/>
+</svg>
