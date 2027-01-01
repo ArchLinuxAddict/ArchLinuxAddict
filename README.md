@@ -48,80 +48,59 @@ Reverse engineer and malware analyst at **FG_Teams — Security Research**. I wo
 
 Selected tools and research — stars, downloads, and releases refresh daily.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<p align="center">
+  <a href="https://github.com/ArchLinuxAddict/fgcam">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/card-fgcam-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/card-fgcam-light.svg" />
+      <img width="400" alt="fgcam — Xposed virtual camera module for Android 7+ with Camera1/Camera2 preview and photo replacement, GL renderer, and per-app profiles." src="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/card-fgcam-dark.svg" />
+    </picture>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/ArchLinuxAddict/fg-unpack">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/card-fg-unpack-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/card-fg-unpack-light.svg" />
+      <img width="400" alt="fg-unpack — native Blood CLI repairing APKEditor 1.4.9 p -dex-level 1 APKs (DEX payloads, manifest, resources, ZIP) with Linux x86-64 and Android arm64 binaries." src="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/card-fg-unpack-dark.svg" />
+    </picture>
+  </a>
+</p>
 
-<a href="https://github.com/ArchLinuxAddict/fgcam">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/card-fgcam-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/card-fgcam-light.svg" />
-  <img width="100%" alt="fgcam — Xposed virtual camera module for Android 7+ with Camera1/Camera2 preview and photo replacement, GL renderer, and per-app profiles." src="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/card-fgcam-dark.svg" />
-</picture>
-</a>
+<p align="center">
+  <a href="https://github.com/ArchLinuxAddict/repairipfix">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/card-repairipfix-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/card-repairipfix-light.svg" />
+      <img width="400" alt="repairipfix — LSPosed module bypassing Google PairIP licensing checks and startup-VM anti-tamper for supported apps." src="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/card-repairipfix-dark.svg" />
+    </picture>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/ArchLinuxAddict/recklesshook">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/card-recklesshook-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/card-recklesshook-light.svg" />
+      <img width="400" alt="recklesshook — LSPosed/Xposed module overlaying Reckless chess engine analysis (arrows, eval bar, MultiPV) on Chess.com and Checkmate boards." src="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/card-recklesshook-dark.svg" />
+    </picture>
+  </a>
+</p>
 
-</td>
-<td width="50%" valign="top">
-
-<a href="https://github.com/ArchLinuxAddict/fg-unpack">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/card-fg-unpack-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/card-fg-unpack-light.svg" />
-  <img width="100%" alt="fg-unpack — native Blood CLI repairing APKEditor 1.4.9 p -dex-level 1 APKs (DEX payloads, manifest, resources, ZIP) with Linux x86-64 and Android arm64 binaries." src="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/card-fg-unpack-dark.svg" />
-</picture>
-</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://github.com/ArchLinuxAddict/repairipfix">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/card-repairipfix-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/card-repairipfix-light.svg" />
-  <img width="100%" alt="repairipfix — LSPosed module bypassing Google PairIP licensing checks and startup-VM anti-tamper for supported apps." src="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/card-repairipfix-dark.svg" />
-</picture>
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://github.com/ArchLinuxAddict/recklesshook">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/card-recklesshook-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/card-recklesshook-light.svg" />
-  <img width="100%" alt="recklesshook — LSPosed/Xposed module overlaying Reckless chess engine analysis (arrows, eval bar, MultiPV) on Chess.com and Checkmate boards." src="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/card-recklesshook-dark.svg" />
-</picture>
-</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://github.com/ArchLinuxAddict/dex2c-recovery-toolkit">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/card-dex2c-recovery-toolkit-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/card-dex2c-recovery-toolkit-light.svg" />
-  <img width="100%" alt="dex2c-recovery-toolkit — evidence-driven Python toolkit for Dex2C-protected APK analysis, validation, and provenance manifests." src="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/card-dex2c-recovery-toolkit-dark.svg" />
-</picture>
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://github.com/ArchLinuxAddict/android-shazhudao-rat">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/card-android-shazhudao-rat-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/card-android-shazhudao-rat-light.svg" />
-  <img width="100%" alt="android-shazhudao-rat — teardown of the 杀猪刀 / 朱雀 Android RAT spread via fake TikTok Pro ads: V8 shell, nmmp VM, Go RAT engine, C2, IOCs, YARA, and removal runbook." src="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/card-android-shazhudao-rat-dark.svg" />
-</picture>
-</a>
-
-</td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://github.com/ArchLinuxAddict/dex2c-recovery-toolkit">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/card-dex2c-recovery-toolkit-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/card-dex2c-recovery-toolkit-light.svg" />
+      <img width="400" alt="dex2c-recovery-toolkit — evidence-driven Python toolkit for Dex2C-protected APK analysis, validation, and provenance manifests." src="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/card-dex2c-recovery-toolkit-dark.svg" />
+    </picture>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/ArchLinuxAddict/android-shazhudao-rat">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/card-android-shazhudao-rat-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/card-android-shazhudao-rat-light.svg" />
+      <img width="400" alt="android-shazhudao-rat — teardown of the 杀猪刀 / 朱雀 Android RAT spread via fake TikTok Pro ads: V8 shell, nmmp VM, Go RAT engine, C2, IOCs, YARA, and removal runbook." src="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/card-android-shazhudao-rat-dark.svg" />
+    </picture>
+  </a>
+</p>
 
 ## More Research & Field Work
 
