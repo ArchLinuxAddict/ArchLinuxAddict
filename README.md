@@ -132,9 +132,9 @@ End-to-end teardown of the 杀猪刀 / 朱雀 commercial Android RAT spread via 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,c,cpp,java,kotlin,bash,powershell,linux,androidstudio,windows,git,github&theme=dark&perline=12" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,c,cpp,java,kotlin,bash,powershell,linux,androidstudio,windows,git,github&theme=light&perline=12" />
-  <img alt="Languages and platforms: Python, C, C++, Java, Kotlin, Bash, PowerShell, Linux, Android Studio, Windows, Git, GitHub" src="https://skillicons.dev/icons?i=py,c,cpp,java,kotlin,bash,powershell,linux,androidstudio,windows,git,github&theme=dark&perline=12" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cc%2Ccpp%2Cjava%2Ckotlin%2Cbash%2Cpowershell%2Clinux%2Candroidstudio%2Cwindows%2Cgit%2Cgithub&theme=dark&perline=12" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cc%2Ccpp%2Cjava%2Ckotlin%2Cbash%2Cpowershell%2Clinux%2Candroidstudio%2Cwindows%2Cgit%2Cgithub&theme=light&perline=12" />
+  <img alt="Languages and platforms: Python, C, C++, Java, Kotlin, Bash, PowerShell, Linux, Android Studio, Windows, Git, GitHub" src="https://skillicons.dev/icons?i=py%2Cc%2Ccpp%2Cjava%2Ckotlin%2Cbash%2Cpowershell%2Clinux%2Candroidstudio%2Cwindows%2Cgit%2Cgithub&theme=dark&perline=12" />
 </picture>
 
 </div>
