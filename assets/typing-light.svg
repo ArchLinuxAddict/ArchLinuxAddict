@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 40" width="760" height="40" role="img" aria-labelledby="type-title-l type-desc-l">
+  <title id="type-title-l">Focus areas</title>
+  <desc id="type-desc-l">Android and native reverse engineering, packers, VMPs and Dex2C/JNI recovery, malware analysis and detection engineering.</desc>
+  <defs>
+    <clipPath id="reveal-clip-l">
+      <rect class="reveal" x="34" y="4" width="690" height="32"/>
+    </clipPath>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .reveal {
+      transform-box: fill-box;
+      transform-origin: left center;
+      animation: typing 7.5s steps(68) infinite;
+    }
+    .cursor { animation: blink 1.05s steps(1) infinite; }
+    @keyframes typing {
+      0% { transform: scaleX(0); }
+      56% { transform: scaleX(1); }
+      80% { transform: scaleX(1); }
+      87% { transform: scaleX(0); }
+      100% { transform: scaleX(0); }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { animation: none !important; transform: none !important; }
+      .cursor { animation: none !important; opacity: 1; }
+    }
+  </style>
+  <g clip-path="url(#reveal-clip-l)">
+    <text x="380" y="26" text-anchor="middle" class="mono" font-size="15.5" fill="#24292f" textLength="680" lengthAdjust="spacing">Android &amp; Native RE · Packers &amp; VMPs · Malware Analysis · Detection</text>
+  </g>
+  <rect class="cursor" x="728" y="10" width="8" height="20" rx="1.5" fill="#0969da"/>
+</svg>

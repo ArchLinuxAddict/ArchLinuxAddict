@@ -1,4 +1,4 @@
-name: Generate Contribution Graphic
+name: Generate Profile Graphics
 
 on:
   schedule:
@@ -11,9 +11,12 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
-      - name: Generate animated contribution grid SVGs
+      - name: Checkout profile repository
+        uses: actions/checkout@v7
+
+      - name: Generate animated contribution graph SVGs
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
@@ -21,10 +24,21 @@ jobs:
             dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=#0969da&color_dots=#ebedf0,#9ecbff,#409eff,#1f6feb,#0550ae
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#58a6ff&color_dots=#161b22,#0e4429,#006d32,#26a641,#39d353
 
-      - name: Publish SVGs to output branch
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
+      - name: Generate self-hosted stats and language SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USER: ${{ github.repository_owner }}
+        run: python3 .github/scripts/generate_stats.py dist
+
+      - name: Publish generated SVGs to output branch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          cd dist
+          git init -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -m "Update generated profile graphics"
+          git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output

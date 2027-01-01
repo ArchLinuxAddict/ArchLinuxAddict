@@ -3,44 +3,40 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img width="100%" alt="Eliza Pears — Reverse Engineer and Malware Analyst at FG_Teams" src="./assets/hero-dark.svg" />
+  <img width="100%" alt="Eliza Pears — Reverse Engineer and Malware Analyst at FG_Teams Security Research" src="./assets/hero-dark.svg" />
 </picture>
 
-<a href="https://github.com/ArchLinuxAddict">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1100&color=58A6FF&center=true&vCenter=true&width=720&lines=Android+%26+Native+Reverse+Engineering;Packers%2C+VMPs+%26+Dex2C%2FJNI+Recovery;Malware+Analysis+%26+Detection+Engineering" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1100&color=0969DA&center=true&vCenter=true&width=720&lines=Android+%26+Native+Reverse+Engineering;Packers%2C+VMPs+%26+Dex2C%2FJNI+Recovery;Malware+Analysis+%26+Detection+Engineering" />
-    <img alt="Focus areas: Android and native reverse engineering, packers/VMPs/Dex2C recovery, malware analysis and detection engineering" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1100&color=58A6FF&center=true&vCenter=true&width=720&lines=Android+%26+Native+Reverse+Engineering;Packers%2C+VMPs+%26+Dex2C%2FJNI+Recovery;Malware+Analysis+%26+Detection+Engineering" />
-  </picture>
-</a>
+<h3 align="center">Reverse Engineer &amp; Malware Analyst · FG_Teams — Security Research</h3>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/typing-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/typing-light.svg" />
+  <img alt="Focus areas: Android and native reverse engineering, packers and VMPs, malware analysis and detection engineering" src="./assets/typing-dark.svg" />
+</picture>
 
 <br/>
 
-<a href="https://github.com/ArchLinuxAddict?tab=repositories">
-  <img alt="Total GitHub stars" src="https://img.shields.io/github/stars/ArchLinuxAddict?affiliations=OWNER&label=Stars&style=flat-square&color=2F81F7&labelColor=0D1117&logo=github" />
-</a>
 <a href="https://github.com/ArchLinuxAddict?tab=followers">
-  <img alt="GitHub followers" src="https://img.shields.io/github/followers/ArchLinuxAddict?label=Followers&style=flat-square&color=2F81F7&labelColor=0D1117&logo=github" />
+  <img alt="GitHub followers" src="https://img.shields.io/github/followers/ArchLinuxAddict?label=Followers&style=flat-square&color=2F81F7&logo=github" />
 </a>
-<img alt="FG Teams — Security Research" src="https://img.shields.io/badge/FG_Teams-Security_Research-8957E5?style=flat-square&labelColor=0D1117" />
-<img alt="Platform: Arch Linux" src="https://img.shields.io/badge/Platform-Arch_Linux-1793D1?style=flat-square&labelColor=0D1117&logo=archlinux&logoColor=white" />
+<a href="https://github.com/ArchLinuxAddict?tab=repositories">
+  <img alt="Total GitHub stars" src="https://img.shields.io/github/stars/ArchLinuxAddict?affiliations=OWNER&label=Stars&style=flat-square&color=2F81F7&logo=github" />
+</a>
+<img alt="FG Teams — Security Research" src="https://img.shields.io/badge/FG_Teams-Security_Research-8957E5?style=flat-square" />
+<img alt="Platform: Arch Linux" src="https://img.shields.io/badge/Platform-Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white" />
 
 </div>
 
-<br/>
-
 ## Overview
 
-Reverse engineer and malware analyst at **FG_Teams — Security Research**. I analyze obfuscated Android and native binaries, reverse-engineer application protectors (packers, VM-based obfuscation, Dex2C/JNI), and turn malware investigations into reproducible analysis tooling, YARA rules, IOC packages, and removal runbooks. Published work is independent, sanitized, and evidence-backed — deterministic tools remain authoritative.
+Reverse engineer and malware analyst at **FG_Teams — Security Research**. I work on Android and native internals, application protectors (packers, virtualization-based obfuscation, Dex2C/JNI, PairIP), malware analysis, and Android tooling — from LSPosed modules and native unpackers to YARA rules, IOC packages, and removal runbooks. Everything published here is independent and evidence-backed.
 
-## Core Focus
+## Focus
 
-| Domain | Scope |
-| --- | --- |
-| **Android & Native RE** | DEX internals, JNI (`JNI_OnLoad`, `RegisterNatives`), ELF binary analysis, cross-ABI behavior |
-| **Application Protectors** | Packers, virtualization-based protection (VMPs), Dex2C native transforms, runtime hooking |
-| **Malware Analysis & Detection** | Android RATs, adware, Windows crypto hijackers — kill chains, C2, IOCs, YARA, remediation |
-| **Analysis Tooling** | Python reconstruction pipelines, Ghidra scripting, Frida instrumentation, provenance manifests |
+- **Android & native RE** — DEX internals, JNI (`JNI_OnLoad`, `RegisterNatives`), ELF analysis, cross-ABI behavior
+- **Protectors & packers** — VMPs, Dex2C native transforms, APKEditor/Blood protection, PairIP / startup-VM research
+- **Malware analysis & detection** — Android RATs, adware, Windows clippers: kill chains, C2, IOCs, YARA, removal runbooks
+- **Tooling** — Python reconstruction pipelines, Ghidra scripting, Frida instrumentation, LSPosed / Xposed modules
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
@@ -48,71 +44,82 @@ Reverse engineer and malware analyst at **FG_Teams — Security Research**. I an
   <img width="100%" alt="" src="./assets/divider-dark.svg" />
 </picture>
 
-## Featured Research & Tooling
+## Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### [dex2c-recovery-toolkit](https://github.com/ArchLinuxAddict/dex2c-recovery-toolkit)
+### [fgcam](https://github.com/ArchLinuxAddict/fgcam)
 
-Evidence-driven analysis and recovery pipeline for Dex2C-protected APKs: DEX/ELF inventory, transformed-method discovery, `JNI_OnLoad` / `RegisterNatives` mapping, validation, and SHA-256 provenance manifests. Companion methodology and synthetic fixtures in [dex2c-recovery-lab](https://github.com/ArchLinuxAddict/dex2c-recovery-lab).
+Xposed virtual camera module replacing Camera1/Camera2 preview and photo capture on Android 7.0+ (built and tested on Android 16/17). Supports LSPosed, Vector, and LSPatch with per-app media profiles, GL preview renderer, and no internet permission or telemetry.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![JNI](https://img.shields.io/badge/JNI-8957E5?style=flat-square)
-![CI](https://github.com/ArchLinuxAddict/dex2c-recovery-toolkit/actions/workflows/tests.yml/badge.svg)
+<sub><strong>Java</strong> · MIT · v1.5.0 · 10★ · 7 releases</sub>
 
 </td>
 <td width="50%" valign="top">
 
-### [sckit-vmp-research](https://github.com/ArchLinuxAddict/sckit-vmp-research)
+### [fg-unpack](https://github.com/ArchLinuxAddict/fg-unpack)
 
-Sanitized static reconstruction of the SckitVMP Android VM protector: container layout, XOR/modified-UTF-8 string decoding, **1,845 method records**, managed-to-native bridge (`libsnehakimakichut.so`), and **159 mapped VM opcodes** across **116 unique handlers**.
+Native Blood CLI that repairs APKs protected with APKEditor 1.4.9 `p -dex-level 1` at the byte level: invalid DEX payloads, fake manifest chunks, renamed resource types, and ZIP tampering. Ships Linux x86-64 and Android arm64 (Termux) binaries with SHA-256 checksums.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Ghidra](https://img.shields.io/badge/Ghidra-FF6A00?style=flat-square)
-![VMP](https://img.shields.io/badge/VMP-8957E5?style=flat-square)
+<sub><strong>Blood 0.0.30</strong> · MIT · v0.1.0 · 65 unit tests</sub>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [android-shazhudao-rat](https://github.com/ArchLinuxAddict/android-shazhudao-rat)
+### [repairipfix](https://github.com/ArchLinuxAddict/repairipfix)
 
-End-to-end teardown of the 杀猪刀 (Shazhudao) / 朱雀 (Zhuque) commercial Android RAT distributed via Instagram ads as a fake "TikTok Pro" APK: V8 loader, `nmmp` VM, Go RAT engine (`libdxs.so`), payload decryptor, C2 infrastructure, IOCs, YARA rules, and removal runbook.
+LSPosed module that bypasses Google PairIP licensing checks and the startup anti-tamper VM for supported apps, with built-in profiles for Checkmate, Location Changer, and GPS Map Camera.
 
-![YARA](https://img.shields.io/badge/YARA-8957E5?style=flat-square)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Threat Intel](https://img.shields.io/badge/Threat_Intel-2F81F7?style=flat-square)
+<sub><strong>Kotlin</strong> · Apache-2.0 · v1.0.0 · 3★</sub>
 
 </td>
 <td width="50%" valign="top">
 
-### [windows-webview2-clipboard-hijacker](https://github.com/ArchLinuxAddict/windows-webview2-clipboard-hijacker)
+### [recklesshook](https://github.com/ArchLinuxAddict/recklesshook)
 
-Field report and detection toolkit for a Windows crypto clipper masquerading as `msedgeview.dll` via a `WPDShServiceObj` HKCU COM hijack: all **43 API hashes** cracked, encrypted **23-chain wallet pool** decrypted, on-chain tracing, canary test, IOC checker, and removal script.
+LSPosed/Xposed module that overlays Reckless chess engine analysis on Chess.com and Checkmate boards: best-move and MultiPV arrows, eval bar, depth/PV badges, and a bundled arm64 UCI engine.
 
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square)
-![Detection](https://img.shields.io/badge/Detection-2F81F7?style=flat-square)
+<sub><strong>Kotlin</strong> · AGPL-3.0 · v1.0.0 · 2★</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [dex2c-recovery-toolkit](https://github.com/ArchLinuxAddict/dex2c-recovery-toolkit)
+
+Evidence-driven Python toolkit for Dex2C-protected APKs: DEX/ELF inventory, transformed-method discovery, `JNI_OnLoad` / `RegisterNatives` mapping, validation, and SHA-256 provenance manifests. Methodology and synthetic fixtures live in [dex2c-recovery-lab](https://github.com/ArchLinuxAddict/dex2c-recovery-lab).
+
+<sub><strong>Python</strong> · MIT · v1.0.0 beta · 5★</sub>
+<a href="https://github.com/ArchLinuxAddict/dex2c-recovery-toolkit/actions/workflows/tests.yml"><img alt="Dex2C Recovery Toolkit tests" src="https://img.shields.io/github/actions/workflow/status/ArchLinuxAddict/dex2c-recovery-toolkit/tests.yml?branch=main&label=tests&style=flat-square&logo=github" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+### [android-shazhudao-rat](https://github.com/ArchLinuxAddict/android-shazhudao-rat)
+
+End-to-end teardown of the 杀猪刀 / 朱雀 commercial Android RAT spread via Instagram ads as a fake "TikTok Pro" APK: V8 XOR shell, nmmp VM, Go RAT engine (`libdxs.so`), C2 infrastructure, IOCs, 3 YARA rules, payload decryptor, and removal runbook.
+
+<sub><strong>YARA</strong> · <strong>Python</strong> · 4★ · IOCs + removal runbook</sub>
 
 </td>
 </tr>
 </table>
 
-### Additional Projects & Upstream Work
+## More Research & Field Work
 
-| Repository | Focus | Summary |
+| Repository | Area | Highlights |
 | --- | --- | --- |
-| **[nexus-bi](https://github.com/ArchLinuxAddict/nexus-bi)** | Binary Reconstruction | Tool-first pipeline (Ghidra, JADX, CFR) with a 16.4M-parameter residual transformer (`residual-v15-joint`, `v0.1.0`) improving held-out JNI/Java repair accuracy from 12.0% to 33.0%. |
-| **[fgcam](https://github.com/ArchLinuxAddict/fgcam)** | Android / Xposed | Virtual camera module (`v1.5.0`) supporting Camera1/Camera2 preview & photo replacement for Android 7–17 across LSPosed, Vector, and LSPatch. |
-| **[oppo-a79-rbx-adware-teardown](https://github.com/ArchLinuxAddict/oppo-a79-rbx-adware-teardown)** | Mobile Malware | Static teardown, YARA/ADB detection, and removal of a HOME-role hijacking adware launcher and fake cleaner on OPPO A79 5G (Android 15). |
-| **[android-carrier-lock-field-kit](https://github.com/ArchLinuxAddict/android-carrier-lock-field-kit)** | Device Auditing | Read-only ADB audit scripts, official-unlock cleanup, FRP notes, and BootROM CVE-2022-38694 failure signature documentation (no exploit or lock bypass). |
-| **[RePairip](https://github.com/ArchLinuxAddict/RePairip)** *(upstream PRs: [#8](https://github.com/ispointer/RePairip/pull/8), [#12](https://github.com/ispointer/RePairip/pull/12), [#13](https://github.com/ispointer/RePairip/pull/13), [#14](https://github.com/ispointer/RePairip/pull/14))* | Packer Research | Merged Frida-based capture support (no CorePatch), release-JAR support, script hardening, and Android 15 logging fixes into [ispointer/RePairip](https://github.com/ispointer/RePairip). |
+| **[sckit-vmp-research](https://github.com/ArchLinuxAddict/sckit-vmp-research)** | Android VMP research | Static reconstruction of the SckitVMP container: 1,845 method records, 6,004 strings, 159 mapped opcodes across 116 unique handlers. |
+| **[windows-webview2-clipboard-hijacker](https://github.com/ArchLinuxAddict/windows-webview2-clipboard-hijacker)** | Windows malware analysis | HKCU `WPDShServiceObj` COM hijack posing as `msedgeview.dll`; recovered 23-address / 23-chain wallet pool, on-chain tracing, IOC checker, canary test, and removal script. |
+| **[dex2c-recovery-lab](https://github.com/ArchLinuxAddict/dex2c-recovery-lab)** | RE methodology lab | Evidence classes, sanitized campaign findings, and reproducible synthetic fixtures for the Dex2C Recovery Toolkit. |
+| **[oppo-a79-rbx-adware-teardown](https://github.com/ArchLinuxAddict/oppo-a79-rbx-adware-teardown)** | Mobile adware teardown | Two Google Play adware apps on OPPO A79 5G (Android 15): HOME-role launcher hijacker and fake "Delete Apps" cleaner, with YARA/IOCs and ADB removal. |
+| **[android-carrier-lock-field-kit](https://github.com/ArchLinuxAddict/android-carrier-lock-field-kit)** | Device field kit | Airtel Exclusive POCO/Redmi field kit: read-only ADB audit, official-unlock cleanup, reset/FRP notes, and CVE-2022-38694 BootROM failure signature. No exploit or bypass. |
+| **[RePairip](https://github.com/ArchLinuxAddict/RePairip)** *(fork / upstream)* | Packer research & contributions | 4 merged PRs to [ispointer/RePairip](https://github.com/ispointer/RePairip) ([#8](https://github.com/ispointer/RePairip/pull/8), [#12](https://github.com/ispointer/RePairip/pull/12), [#13](https://github.com/ispointer/RePairip/pull/13), [#14](https://github.com/ispointer/RePairip/pull/14)): Frida-based capture without CorePatch, release-JAR support, Android 15 logging fix, and README updates. |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
@@ -120,7 +127,7 @@ Field report and detection toolkit for a Windows crypto clipper masquerading as 
   <img width="100%" alt="" src="./assets/divider-dark.svg" />
 </picture>
 
-## Toolchain & Stack
+## Toolchain
 
 <div align="center">
 
@@ -132,9 +139,10 @@ Field report and detection toolkit for a Windows crypto clipper masquerading as 
 
 </div>
 
-- **Binary & Dynamic Analysis:** Ghidra, IDA Pro, radare2, Frida, x64dbg, llvm-objdump
-- **Android Internals:** JADX, CFR, apktool, smali/baksmali, ADB, Android NDK, Xposed / LSPosed
-- **Detection & Network:** YARA, Wireshark, Burp Suite
+- **Binary & dynamic analysis:** Ghidra, IDA Pro, radare2, Frida, x64dbg
+- **Android internals:** JADX, CFR, apktool, smali/baksmali, ADB, Android NDK, LSPosed / Xposed, LSPatch
+- **Detection & network:** YARA, Wireshark, Burp Suite
+- **Languages:** Python, Java, Kotlin, C / C++, PowerShell, Bash, Blood
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
@@ -155,35 +163,29 @@ Field report and detection toolkit for a Windows crypto clipper masquerading as 
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ArchLinuxAddict&theme=github_dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ArchLinuxAddict&theme=default" />
-  <img width="780" alt="GitHub contribution timeline and profile summary for ArchLinuxAddict" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ArchLinuxAddict&theme=github_dark" />
-</picture>
-
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ArchLinuxAddict&theme=github_dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ArchLinuxAddict&theme=default" />
-  <img width="385" alt="GitHub statistics card for ArchLinuxAddict" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ArchLinuxAddict&theme=github_dark" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/stats-light.svg" />
+  <img width="400" alt="GitHub snapshot: public projects, stars, forks, releases, release downloads, and followers" src="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/stats-dark.svg" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ArchLinuxAddict&theme=github_dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ArchLinuxAddict&theme=default" />
-  <img width="385" alt="Most committed languages card for ArchLinuxAddict" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ArchLinuxAddict&theme=github_dark" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/langs-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/langs-light.svg" />
+  <img width="400" alt="Language mix by repository bytes across public projects" src="https://raw.githubusercontent.com/ArchLinuxAddict/ArchLinuxAddict/refs/heads/output/langs-dark.svg" />
 </picture>
 
 </div>
 
 ## Responsible Research & Contact
 
-- **Sanitized by default:** published research excludes third-party binaries, proprietary code, and personal or environmental data.
-- **Contact & collaboration:** open an issue in the relevant research repository for technical questions, corrections, reproducible artifacts, or collaboration.
+- **Scope & disclosure:** each research repository states its own scope, limitations, and responsible-use terms; do not use released tooling against systems or apps you are not authorized to test or modify.
+- **Questions, corrections, collaboration:** open an issue on the relevant repository.
 
 <br/>
+
+<p align="center"><sub>Evidence-first security research · FG_Teams · Arch Linux</sub></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-  <img width="100%" alt="Evidence-first security research — Sanitized by default — FG_Teams — Arch Linux" src="./assets/footer-dark.svg" />
+  <img width="100%" alt="" src="./assets/footer-dark.svg" />
 </picture>
