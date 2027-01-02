@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 176" width="420" height="176" role="img" aria-labelledby="card-title-dex2c-recovery-toolkit card-desc-dex2c-recovery-toolkit">
+  <title id="card-title-dex2c-recovery-toolkit">dex2c-recovery-toolkit — RE TOOLING</title>
+  <desc id="card-desc-dex2c-recovery-toolkit">dex2c-recovery-toolkit — Re Tooling: Dex2C-protected APK recovery pipeline: DEX/ELF inventory, JNI mapping, validation, and SHA-256 provenance manifests. Language: Python. v1.0.0 beta · MIT. Stars: 5. Release downloads: 0.</desc>
+  <defs>
+    <linearGradient id="bg-dex2c-recovery-toolkit" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f8fbff"/>
+    </linearGradient>
+    <linearGradient id="accent-dex2c-recovery-toolkit" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0969da"/>
+      <stop offset="100%" stop-color="#8250df"/>
+    </linearGradient>
+    <radialGradient id="glow-dex2c-recovery-toolkit" cx="12%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0969da" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-dex2c-recovery-toolkit" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#d0d7de" stroke-width="0.5" stroke-opacity="0.28"/>
+    </pattern>
+    <clipPath id="clip-dex2c-recovery-toolkit">
+      <rect x="1" y="1" width="418" height="174" rx="12" ry="12"/>
+    </clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+  <g clip-path="url(#clip-dex2c-recovery-toolkit)">
+    <rect width="420" height="176" fill="url(#bg-dex2c-recovery-toolkit)"/>
+    <rect width="420" height="176" fill="url(#grid-dex2c-recovery-toolkit)"/>
+    <rect width="420" height="176" fill="url(#glow-dex2c-recovery-toolkit)"/>
+    <rect x="0" y="0" width="420" height="2.5" fill="url(#accent-dex2c-recovery-toolkit)"/>
+    <rect x="18" y="15" width="86" height="21" rx="10.5" fill="#ddf4ff" stroke="#9ecbff" stroke-width="1"/>
+    <text x="29" y="29" class="mono" font-size="9" letter-spacing="1" fill="#0969da">RE TOOLING</text>
+    <circle cx="358.6" cy="27" r="3.5" fill="#3572a5"/><text x="402" y="31" text-anchor="end" class="sans" font-size="10.5" fill="#57606a">Python</text>
+    <text x="18" y="64" class="sans" font-size="19.5" font-weight="700" fill="#1f2328">dex2c-recovery-toolkit</text>
+    <text x="18" y="88" class="sans" font-size="11.5" fill="#424a53">Dex2C-protected APK recovery pipeline: DEX/ELF inventory,</text><text x="18" y="106" class="sans" font-size="11.5" fill="#424a53">JNI mapping, validation, and SHA-256 provenance manifests.</text>
+    <line x1="18" y1="124" x2="402" y2="124" stroke="#eaeef2" stroke-width="1"/>
+    <g transform="translate(18.0, 139.5)"><path d="M6 0.9l1.64 3.32 3.66.53-2.65 2.58.63 3.65L6 9.26 2.72 10.98l.63-3.65L.7 4.75l3.66-.53z" fill="#9a6700"/></g><text x="34.0" y="151" class="mono" font-size="9.5" fill="#57606a">5</text>
+    <text x="402" y="151" text-anchor="end" class="mono" font-size="9.5" fill="#57606a">v1.0.0 beta · MIT</text>
+  </g>
+  <rect x="1" y="1" width="418" height="174" rx="12" ry="12" fill="none" stroke="#d0d7de" stroke-width="1.2"/>
+</svg>
